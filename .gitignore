@@ -1,0 +1,11 @@
+# Large data files
+*.zip
+*.csv
+*.parquet
+*.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
